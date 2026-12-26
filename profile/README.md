@@ -1,12 +1,20 @@
-## Hi there 👋
+# Welcome to NowScripts!
 
-<!--
+**ServiceNow Development for Impact**
 
-**Here are some ideas to get you started:**
+NowScripts is a learning community maintained by active ServiceNow professionals and community members.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### What We Share
+- ServiceNow Learning Resources
+- Developer Roadmaps
+- CSA & CAD Preparation
+- ServiceNow AI and Now Assist
+- Practical Projects and Tutorials
+- Community Knowledge Sharing
+
+### Our Mission
+To help learners and developers learn, build, and grow in the ServiceNow ecosystem.
+
+🌐 Website: https://nowscripts.in
+
+🔗 LinkedIn: https://www.linkedin.com/company/nowscripts/
